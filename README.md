@@ -1,5 +1,6 @@
 # PayShield AI — Real-Time Fraud Prevention Layer for UPI
 
+📄 **[View the Presentation PDF](./ABCD%20Tech%20Fin-O-Hack.pdf)**
 
 ## 🏦 Overview
 
