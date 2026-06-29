@@ -1,11 +1,5 @@
 # PayShield AI — Real-Time Fraud Prevention Layer for UPI
 
-## 🔗 Live Links & Access
-- **Frontend App & Analyst Dashboard**: [http://localhost:5173](http://localhost:5173) 
-*(Ensure the frontend server is running locally to access)*
-- **Backend API Docs (Swagger)**: [http://localhost:8000/docs](http://localhost:8000/docs)
-
----
 
 ## 🏦 Overview
 
